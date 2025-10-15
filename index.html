@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz cumpleaños joven aun</title>
+  <link rel="stylesheet" href="estilo.css">
+  <style>
+    .mini-img {
+      width: 110px; /* tamaño pequeño */
+      height: auto;
+	  display: block; 
+	  margin: 10px auto;
+     
+      border-radius: 12px; /* opcional: bordes suaves */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="imgBox">
+      <div class="bark"></div>
+      <img src="✨🎶 ¡FELICIDADES A NUESTRO AMADO JOSÉ MADERO! 🎶✨Hoy celebramos a un artista que con su música, .jpg" alt="Portada">
+    </div>
+
+    <div class="details">
+      <h4 class="color3">FELIZ CUMPLEAÑOS JOSEPH!</h4>
+      <p></p>Espero lo hayas pasado bien en este día tan especial.
+      <p></p>¡Abrazos y venecas para ti!
+      <p class="text-right"></p> JK 👍 
+
+      <p></p> <img class="mini-img" src="TORTAPP.jpg" alt="Globo">
+      
+    </div>
+  </div>
+ <!-- 🎵 Audio (cámbiale el nombre o URL del archivo) -->
+  <audio id="music" src="PXNDX - Feliz Cumpleaños (Letra) (MTV Unglugged).mp3"></audio>
+
+  <!-- 🎧 Script para reproducir música al pasar el mouse -->
+  <script>
+    const card = document.querySelector('.card');
+    const music = document.getElementById('music');
+
+    card.addEventListener('mouseenter', () => {
+      music.currentTime=10;
+      music.play();
+    });
+
+    card.addEventListener('mouseleave', () => {
+      music.pause();
+      music.currentTime = 10; // Reinicia la canción
+    });
+  </script>
+</body>
+</html>
